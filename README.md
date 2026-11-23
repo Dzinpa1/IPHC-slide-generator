@@ -75,6 +75,14 @@ samples/    a made-up demo PDF and a plain template to try it with
 docs/       preview images
 ```
 
+## Challenges and what I learned
+
+- **Keeping the look identical.** My first approach drew slides from scratch and the style drifted (lost backgrounds, wrong colours). Cloning the template's own slides and swapping only the words fixed that for good.
+- **Messy PDF text.** PDF extraction splits words ("ch urch"), leaves stray characters and loses indentation. I added a Bible-derived word list to rejoin split words, a user-editable corrections file, and warnings for anything that still looks wrong.
+- **Bible references in every spelling.** The bulletin writes "Ps.91", "I Cor.", "Jn." and so on. A fixed lookup table kept missing cases, so the reader now parses the number, the abbreviation and the chapter and verse separately and falls back to matching a unique book-name prefix.
+- **Fitting text without the font.** The program can run on a PC without Tahoma, so font sizes are computed from measured character widths and a safety margin instead of rendering the text.
+- **Design for non-technical users.** One drag-and-drop action, two decks out, clear plain-language warnings, and nothing to configure week to week.
+
 ## Notes
 
 - Built around one church's order-of-service layout; a different bulletin format would need the parsing rules in `parse_bulletin` adjusted.
