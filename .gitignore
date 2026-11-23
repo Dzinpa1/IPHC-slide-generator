@@ -1,0 +1,17 @@
+# build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# data the program downloads or creates on its own
+kjv_bible.json
+bible_cache.json
+
+# generated slides and the church's own files
+*_Prayer_Points.pptx
+*_Confessions.pptx
+*_Slides.pptx
+src/*.pptx
+src/*.pdf

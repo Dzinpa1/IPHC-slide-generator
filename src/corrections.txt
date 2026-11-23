@@ -1,0 +1,6 @@
+# Fixes applied to the text taken from the PDF.
+# One fix per line, written as:   wrong text => right text
+# Lines starting with # are ignored. Matching is exact (capital letters matter).
+# Examples (remove the # to switch one on):
+# 2. perfect redemption => 2. O perfect redemption
+# pattern of job => pattern of Job
